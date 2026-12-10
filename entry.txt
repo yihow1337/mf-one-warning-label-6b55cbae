@@ -1,0 +1,1 @@
+WARNING: Black-and-white printing is disabled when a color you never use runs low. This is not a malfunction.
